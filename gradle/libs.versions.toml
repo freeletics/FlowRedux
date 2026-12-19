@@ -17,7 +17,7 @@ androidx-compose-foundation = "1.12.1"
 androidx-compose-material = "1.12.1"
 androidx-compose-material3 = "1.4.0"
 
-androidx-activity = "1.13.0"
+androidx-activity = "1.13.1"
 androidx-annotation = "1.11.0"
 androidx-appcompat = "1.8.0"
 androidx-constraintlayout = "2.2.2"
